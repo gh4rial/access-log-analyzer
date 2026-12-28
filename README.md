@@ -14,14 +14,14 @@ Tracks:
 
 ## Files
 
-`stats.c/.h` - Provides the `Log_Stats` structure, and functions for initializing, updating, and destroying it.
-`report.c/.h` - Summarizes the data and prints summary to stdout
-`log_parser.c/.h` - Fills out a `Log_Entry` structure for each valid log line
-`hash_table.c/.h` - Simple hash table with strings for keys and longs as values, taken from [c-programming-practice](https://github.com/gh4rial/c-programming-practice.git)
-`strings.c/.h` - Simple sized string and string view utilities for C
-`main.c` - Entry point of the program. Responsible for calling all the modules
-`Makefile` - Used to build the program
-`test-data/sample.log` - Sample data
+- `stats.c/.h` - Provides the `Log_Stats` structure, and functions for initializing, updating, and destroying it.
+- `report.c/.h` - Summarizes the data and prints summary to stdout
+- `log_parser.c/.h` - Fills out a `Log_Entry` structure for each valid log line
+- `hash_table.c/.h` - Simple hash table with strings for keys and longs as values, taken from [c-programming-practice](https://github.com/gh4rial/c-programming-practice.git)
+- `strings.c/.h` - Simple sized string and string view utilities for C
+- `main.c` - Entry point of the program. Responsible for calling all the modules
+- `Makefile` - Used to build the program
+- `test-data/sample.log` - Sample data
 
 ## Structures
 
